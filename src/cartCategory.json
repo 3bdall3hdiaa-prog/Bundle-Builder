@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "cameras",
+        "category": "cameras"
+    },
+    {
+        "id": 2,
+        "name": "sensors",
+        "category": "sensors"
+    },
+    {
+        "id": 4,
+        "name": "accessories",
+        "category": "add extra protection"
+    },
+    {
+        "id": 3,
+        "name": "plan",
+        "category": "plan"
+    }
+]

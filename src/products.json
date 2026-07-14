@@ -1,0 +1,96 @@
+[
+    {
+        "id": 1,
+        "image": "/7377c4c026acb3c476e41ccec1e0376490ee2cb9.png",
+        "name": "Wyze Cam v4",
+        "discription": "The clearest Wyze Cam ever made.",
+        "price": 300,
+        "category": "cameras",
+        "discount": 22,
+        "colors": [
+            {
+                "id": 1,
+                "color": "white",
+                "image": "/2989bafdebb392f5c271645b0aa3977ff131a2f7.png"
+            },
+            {
+                "id": 2,
+                "color": "black",
+                "image": "/dfa724c811c98887e295ddf6d1b842bf7f555246.png"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "image": "/6e1650a4902c8e51d612c6363434bb36c8d74688 (1).png",
+        "name": "Wyze Cam Pan v3",
+        "category": "cameras",
+        "discription": "360° pan and 180° tilt security camera.",
+        "price": 500,
+        "discount": 100,
+        "colors": [
+            {
+                "id": 1,
+                "color": "white",
+                "image": "/a0088c61da6ff66f06d71bdbe9496a53344f2c0e.png"
+            },
+            {
+                "id": 2,
+                "color": "black",
+                "image": "/9635a12db624c130033a4166489f19d4dd442883.png"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "image": "/50a6f9b3cf2a431126be6488ddfca6647e979827.png",
+        "name": "Wyze Cam Floodlight v2",
+        "category": "cameras",
+        "discription": "2K floodlight camera with a 160° wide-angle view for your garage.",
+        "price": 500,
+        "discount": 22,
+        "colors": [
+            {
+                "id": 1,
+                "color": "white",
+                "image": "/96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png"
+            },
+            {
+                "id": 2,
+                "color": "black",
+                "image": "/7d83d6ff32c0ddf80e1096fa37910875072ca87a.png"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "image": "/0d7c4e5400ad8bef25d0ac786f415794250cefd5.png",
+        "name": "Wyze Duo Cam Doorbell",
+        "category": "cameras",
+        "discription": "Two cameras. Two views. Double the porch protection.",
+        "price": 500,
+        "discount": 2,
+        "colors": []
+    },
+    {
+        "id": 5,
+        "image": "/25ced552047f1e871354f9620f3a60c5948b3b1a.png",
+        "name": "Wyze Battery Cam Pro",
+        "category": "cameras",
+        "discription": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+        "price": 300,
+        "discount": 0,
+        "colors": [
+            {
+                "id": 1,
+                "color": "white",
+                "image": "/25ced552047f1e871354f9620f3a60c5948b3b1a.png"
+            },
+            {
+                "id": 2,
+                "color": "black",
+                "image": "/5a86d03ace4842214c1d63d582b0c618fc4bdedf.png"
+            }
+        ]
+    }
+]

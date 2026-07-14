@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "cameras",
+        "title": "Choose your cameras",
+        "numStep": 1,
+        "icon": "CameraIcon"
+    },
+    {
+        "id": 2,
+        "name": "plan",
+        "title": "Choose your plan",
+        "numStep": 2,
+        "icon": "PlanIcon"
+    },
+    {
+        "id": 3,
+        "name": "sensors",
+        "title": "Choose your sensors",
+        "numStep": 3,
+        "icon": "SensorsIcon"
+    },
+    {
+        "id": 4,
+        "name": "extra",
+        "title": "Add extra protection",
+        "numStep": 4,
+        "icon": "ExtraIcon"
+    }
+]
